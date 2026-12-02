@@ -240,6 +240,10 @@ const COPY_HOSTS = ['https://fapi.binance.com', 'https://www.binance.com/fapi'];
 const OKX_HOSTS = ['https://www.okx.com.', 'https://app.okx.com', 'https://www.okx.com']; // www.okx.com 从 Worker 出口被 CF 拦 1016；带尾点的主机名 www.okx.com. 与 www 同一密钥库、可能绕开拦截，放第一；app.okx.com 是另一套集群（部分账户的 Key 在那边查不到、回 50119），只作备选；aws.okx.com 实测连不通
 const COPY_MAX_ORDERS_PER_RUN = 10;
 const COPY_MIN_ADJUST_NOTIONAL = 3; // 小于这个名义额的仓位偏差不追（省手续费、防抖动），全平除外；2026-11-19 由 15 降到 5、2026-11-21 再降到 3（用户拍板）
+// 跳过名单：这些品种在欧易没有对应的 USDT 永续合约，执行器跟不了，每分钟重试只会刷“下单失败”日志、
+// 还逼每轮写一次状态白烧 KV 额度。2026-12-02 用户拍板跳过 ANT（欧易无 ANT USDT 永续，
+// 执行器 17:23–17:39 已连失败 15 次）。以后欧易上了该合约，再从名单里去掉即可恢复跟单。
+const COPY_SKIP_SYMBOLS = new Set(['ANTUSDT']);
 // 仓位比例规则（2026-11-19 用户拍板，取代固定锚定为主算法）：默认按双方权益比例——
 // 我方每笔仓位名义金额 = 带单员该笔名义金额 ×（我方权益 ÷ 带单员权益），
 // 两边仓位占各自权益的百分比始终一致（例：他权益 38 万、开 10 万＝26.3%，我方也开我方权益的 26.3%）。
@@ -856,6 +860,7 @@ async function runCopyExecutor(env, username, opts) {
     const ev = copyEventDesired(fullDesired, actual, curLeader, state.prevLeader || null, state.followPending || {});
     let desired = ev.desired;
     for (const k in guards.locked) delete desired[k]; // 锁定的仓不再跟回
+    for (const k in desired) if (COPY_SKIP_SYMBOLS.has(desired[k].symbol)) delete desired[k]; // 跳过名单的品种不跟（欧易没该合约），不下单、不记失败、不设杠杆
     // pending 修剪：已经开出仓的（actual 里有了）摘掉，只留还没开出且他还持有的
     const newPending = {};
     for (const k in ev.pending) if (!actual[k] && curLeader[k]) newPending[k] = true;
