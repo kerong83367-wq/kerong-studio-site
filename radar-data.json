@@ -6,35 +6,50 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-04T21:51:19.21221+08:00",
-  "equity": 408301.45629045,
-  "equityUpdatedAt": "2026-12-04T21:51:19.212209+08:00",
-  "marginBalance": 408301.45629045,
-  "marginBalanceUpdatedAt": "2026-12-04T21:51:19.212209+08:00",
+  "lastUpdatedAt": "2026-12-05T05:41:34.466193+08:00",
+  "equity": 355064.49980693,
+  "equityUpdatedAt": "2026-12-05T05:41:34.466192+08:00",
+  "marginBalance": 355064.49980693,
+  "marginBalanceUpdatedAt": "2026-12-05T05:41:34.466192+08:00",
   "equityStale": false,
-  "effectiveLeverage": 2.6387154113738576,
+  "effectiveLeverage": 1.5724755623375408,
   "valuationComplete": true,
-  "notional": 1077391.3451999999,
-  "unrealizedPnl": -89875.44775398384,
+  "notional": 558330.249,
+  "unrealizedPnl": -64572.3002769919,
   "positionCount": 1,
   "positions": [
     {
       "symbol": "ANTUSDT",
       "side": "SHORT",
-      "quantity": 8965.56,
+      "quantity": 4482.78,
       "quantityUnit": "币",
       "entryPrice": 110.145478636696,
-      "markPrice": 120.17,
+      "markPrice": 124.55,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 1077391.3451999999,
-      "unrealizedPnl": -89875.44775398384,
+      "notional": 558330.249,
+      "unrealizedPnl": -64572.3002769919,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-04T13:51:28.013134814Z",
-      "updatedAt": "2026-12-04T21:51:19.209553+08:00"
+      "priceUpdatedAt": "2026-12-04T21:41:44.111897564Z",
+      "updatedAt": "2026-12-05T05:41:34.463626+08:00"
     }
   ],
   "events": [
+    {
+      "id": 6229,
+      "traderId": 2,
+      "traderName": "熬鹰资本",
+      "symbol": "ANTUSDT",
+      "side": "SHORT",
+      "action": "REDUCE_SHORT",
+      "quantity": 4482.78,
+      "quantityUnit": "币",
+      "price": 125.9343321,
+      "beforeQuantity": 8965.56,
+      "afterQuantity": 4482.78,
+      "sourceTime": "2026-12-05T04:59:07.592+08:00",
+      "detectedAt": "2026-12-05T05:01:15.233408+08:00"
+    },
     {
       "id": 6162,
       "traderId": 2,
@@ -1519,21 +1534,6 @@
       "afterQuantity": 13820405.0,
       "sourceTime": "2026-12-01T23:21:08.041+08:00",
       "detectedAt": "2026-12-01T23:23:17.326468+08:00"
-    },
-    {
-      "id": 6036,
-      "traderId": 2,
-      "traderName": "熬鹰资本",
-      "symbol": "1000PEPEUSDT",
-      "side": "LONG",
-      "action": "REDUCE_LONG",
-      "quantity": 2033.0,
-      "quantityUnit": "币",
-      "price": 0.0035232,
-      "beforeQuantity": 13826166.0,
-      "afterQuantity": 13824133.0,
-      "sourceTime": "2026-12-01T23:21:07.815+08:00",
-      "detectedAt": "2026-12-01T23:23:17.326442+08:00"
     }
   ],
   "history": {
@@ -3517,34 +3517,14 @@
         "complete": true,
         "pnlKind": "OFFICIAL",
         "quality": "已实现盈亏"
-      },
-      {
-        "id": "official-962a5f8bcbf5385b0f7e0902",
-        "traderId": 2,
-        "traderName": "熬鹰资本",
-        "symbol": "BTCUSDT",
-        "side": "SHORT",
-        "openedAt": "2026-08-12T13:56:52.449Z",
-        "closedAt": "2026-08-16T16:16:20.749Z",
-        "entryPrice": 63846.30262679,
-        "exitPrice": 63207.96571757,
-        "peakQuantity": 10.431,
-        "closedQuantity": 10.431,
-        "realizedPnl": 6788.21625804,
-        "quantityUnit": "币",
-        "pnlCurrency": "U",
-        "priceCurrency": "U",
-        "complete": true,
-        "pnlKind": "OFFICIAL",
-        "quality": "已实现盈亏"
       }
     ],
     "status": "READY",
     "source": "OFFICIAL",
     "limited": true,
-    "updatedAt": "2026-12-04T13:50:57.627Z",
+    "updatedAt": "2026-12-04T21:41:28.246Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-04T21:51:28.247524+08:00",
+  "fetchedAt": "2026-12-05T05:41:45.995206+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
