@@ -6,35 +6,50 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-03T10:57:11.447381+08:00",
-  "equity": 472726.36402791,
-  "equityUpdatedAt": "2026-12-03T10:57:11.44738+08:00",
-  "marginBalance": 472726.36402791,
-  "marginBalanceUpdatedAt": "2026-12-03T10:57:11.44738+08:00",
+  "lastUpdatedAt": "2026-12-04T11:56:17.633053+08:00",
+  "equity": 429320.3072567,
+  "equityUpdatedAt": "2026-12-04T11:56:17.633053+08:00",
+  "marginBalance": 429320.3072567,
+  "marginBalanceUpdatedAt": "2026-12-04T11:56:17.633053+08:00",
   "equityStale": false,
-  "effectiveLeverage": 1.915197181934794,
+  "effectiveLeverage": 2.447096475358077,
   "valuationComplete": true,
-  "notional": 905364.2002125347,
-  "unrealizedPnl": -17848.07076651874,
+  "notional": 1050588.2106875172,
+  "unrealizedPnl": -63072.31324150104,
   "positionCount": 1,
   "positions": [
     {
       "symbol": "ANTUSDT",
       "side": "SHORT",
-      "quantity": 8095.24,
+      "quantity": 8965.56,
       "quantityUnit": "币",
-      "entryPrice": 109.63431960584442,
-      "markPrice": 111.83908077,
+      "entryPrice": 110.145478636696,
+      "markPrice": 117.18043387,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 905364.2002125347,
-      "unrealizedPnl": -17848.07076651874,
+      "notional": 1050588.2106875172,
+      "unrealizedPnl": -63072.31324150104,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-03T02:57:08.794005092Z",
-      "updatedAt": "2026-12-03T10:57:11.4452+08:00"
+      "priceUpdatedAt": "2026-12-04T03:56:15.290311101Z",
+      "updatedAt": "2026-12-04T11:56:17.630593+08:00"
     }
   ],
   "events": [
+    {
+      "id": 6162,
+      "traderId": 2,
+      "traderName": "熬鹰资本",
+      "symbol": "ANTUSDT",
+      "side": "SHORT",
+      "action": "ADD_SHORT",
+      "quantity": 870.32,
+      "quantityUnit": "币",
+      "price": 114.9,
+      "beforeQuantity": 8095.24,
+      "afterQuantity": 8965.56,
+      "sourceTime": "2026-12-03T14:27:58.079+08:00",
+      "detectedAt": "2026-12-03T14:30:05.252014+08:00"
+    },
     {
       "id": 6146,
       "traderId": 2,
@@ -1519,21 +1534,6 @@
       "afterQuantity": 13824133.0,
       "sourceTime": "2026-12-01T23:21:07.815+08:00",
       "detectedAt": "2026-12-01T23:23:17.326442+08:00"
-    },
-    {
-      "id": 6035,
-      "traderId": 2,
-      "traderName": "熬鹰资本",
-      "symbol": "1000PEPEUSDT",
-      "side": "LONG",
-      "action": "REDUCE_LONG",
-      "quantity": 4122.0,
-      "quantityUnit": "币",
-      "price": 0.0035235,
-      "beforeQuantity": 13830288.0,
-      "afterQuantity": 13826166.0,
-      "sourceTime": "2026-12-01T23:21:02.632+08:00",
-      "detectedAt": "2026-12-01T23:23:17.326423+08:00"
     }
   ],
   "history": {
@@ -3542,9 +3542,9 @@
     "status": "READY",
     "source": "OFFICIAL",
     "limited": true,
-    "updatedAt": "2026-12-03T02:57:05.561Z",
+    "updatedAt": "2026-12-04T03:55:12.247Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-03T10:57:13.530650+08:00",
+  "fetchedAt": "2026-12-04T11:56:19.286024+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
