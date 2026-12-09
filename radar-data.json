@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-09T09:56:28.53731+08:00",
-  "equity": 1222254.9704581,
-  "equityUpdatedAt": "2026-12-09T09:56:28.537308+08:00",
-  "marginBalance": 1222254.9704581,
-  "marginBalanceUpdatedAt": "2026-12-09T09:56:28.537308+08:00",
+  "lastUpdatedAt": "2026-12-09T22:16:53.147085+08:00",
+  "equity": 1277931.79305554,
+  "equityUpdatedAt": "2026-12-09T22:16:53.147085+08:00",
+  "marginBalance": 1277931.79305554,
+  "marginBalanceUpdatedAt": "2026-12-09T22:16:53.147085+08:00",
   "equityStale": false,
-  "effectiveLeverage": 3.0922560736346973,
+  "effectiveLeverage": 3.0054640061944813,
   "valuationComplete": true,
-  "notional": 3779525.3559292573,
-  "unrealizedPnl": -71944.52977458523,
+  "notional": 3840778.0064,
+  "unrealizedPnl": -10691.87930384309,
   "positionCount": 1,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 29013.28,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 130.26880642,
+      "markPrice": 132.38,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 3779525.3559292573,
-      "unrealizedPnl": -71944.52977458523,
+      "notional": 3840778.0064,
+      "unrealizedPnl": -10691.87930384309,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-09T01:56:50.459932562Z",
-      "updatedAt": "2026-12-09T09:56:28.534411+08:00"
+      "priceUpdatedAt": "2026-12-09T14:16:52.622605956Z",
+      "updatedAt": "2026-12-09T22:16:53.144154+08:00"
     }
   ],
   "events": [
@@ -3542,9 +3542,9 @@
     "status": "READY",
     "source": "OFFICIAL",
     "limited": true,
-    "updatedAt": "2026-12-09T01:53:00.510Z",
+    "updatedAt": "2026-12-09T14:12:41.722Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-09T09:56:53.235613+08:00",
+  "fetchedAt": "2026-12-09T22:16:57.079323+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
