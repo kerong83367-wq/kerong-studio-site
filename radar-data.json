@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-15T16:04:02.285997+08:00",
-  "equity": 751313.07466219,
-  "equityUpdatedAt": "2026-12-15T16:04:02.285997+08:00",
-  "marginBalance": 751313.07466219,
-  "marginBalanceUpdatedAt": "2026-12-15T16:04:02.285997+08:00",
+  "lastUpdatedAt": "2026-12-16T11:39:57.207574+08:00",
+  "equity": 584914.92590396,
+  "equityUpdatedAt": "2026-12-16T11:39:57.207574+08:00",
+  "marginBalance": 584914.92590396,
+  "marginBalanceUpdatedAt": "2026-12-16T11:39:57.207574+08:00",
   "equityStale": false,
-  "effectiveLeverage": 4.3151677583739065,
+  "effectiveLeverage": 5.824456183984318,
   "valuationComplete": true,
-  "notional": 3242041.95622705,
-  "unrealizedPnl": -270338.59925813816,
+  "notional": 3406811.357286049,
+  "unrealizedPnl": -442511.15551713755,
   "positionCount": 2,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 24688.370000000003,
       "quantityUnit": "币",
       "entryPrice": 115.8747954222356,
-      "markPrice": 126.50023224,
+      "markPrice": 133.32413267,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 3123084.5386270494,
-      "unrealizedPnl": -262324.7155685903,
+      "notional": 3291555.5172860487,
+      "unrealizedPnl": -430795.6942275897,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-15T08:04:06.938452196Z",
-      "updatedAt": "2026-12-15T16:04:02.284158+08:00"
+      "priceUpdatedAt": "2026-12-16T03:40:00.057697551Z",
+      "updatedAt": "2026-12-16T11:39:57.206278+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -39,14 +39,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 124.37,
+      "markPrice": 120.5,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 118957.41760000052,
-      "unrealizedPnl": -8013.883689547842,
+      "notional": 115255.8400000005,
+      "unrealizedPnl": -11715.461289547862,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-15T08:04:06.938452196Z",
-      "updatedAt": "2026-12-15T16:04:02.284363+08:00"
+      "priceUpdatedAt": "2026-12-16T03:40:00.057697551Z",
+      "updatedAt": "2026-12-16T11:39:57.206383+08:00"
     }
   ],
   "events": [
@@ -3557,9 +3557,9 @@
     "status": "READY",
     "source": "OFFICIAL",
     "limited": true,
-    "updatedAt": "2026-12-15T08:01:33.086Z",
+    "updatedAt": "2026-12-16T03:38:53.503Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-15T16:04:09.500296+08:00",
+  "fetchedAt": "2026-12-16T11:40:04.760069+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
