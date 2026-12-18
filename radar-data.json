@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-18T10:20:34.319174+08:00",
-  "equity": 461404.30823611,
-  "equityUpdatedAt": "2026-12-18T10:20:34.319174+08:00",
-  "marginBalance": 461404.30823611,
-  "marginBalanceUpdatedAt": "2026-12-18T10:20:34.319174+08:00",
+  "lastUpdatedAt": "2026-12-18T16:29:31.676602+08:00",
+  "equity": 429467.87984425,
+  "equityUpdatedAt": "2026-12-18T16:29:31.676602+08:00",
+  "marginBalance": 429467.87984425,
+  "marginBalanceUpdatedAt": "2026-12-18T16:29:31.676602+08:00",
   "equityStale": false,
-  "effectiveLeverage": 7.636314362788644,
+  "effectiveLeverage": 8.291121695993318,
   "valuationComplete": true,
-  "notional": 3523428.3460359657,
-  "unrealizedPnl": -532084.8821951245,
+  "notional": 3560770.456308913,
+  "unrealizedPnl": -569301.649322177,
   "positionCount": 2,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 24688.370000000003,
       "quantityUnit": "币",
       "entryPrice": 115.8747954222356,
-      "markPrice": 137.5,
+      "markPrice": 139.01,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 3394650.8750000005,
-      "unrealizedPnl": -533891.0519415415,
+      "notional": 3431930.3137000003,
+      "unrealizedPnl": -571170.4906415413,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-18T02:20:46.805776080Z",
-      "updatedAt": "2026-12-18T10:20:34.317862+08:00"
+      "priceUpdatedAt": "2026-12-18T08:29:45.340570237Z",
+      "updatedAt": "2026-12-18T16:29:31.675303+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -39,14 +39,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 134.63686751,
+      "markPrice": 134.70239065,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 128777.47103596537,
-      "unrealizedPnl": 1806.1697464169988,
+      "notional": 128840.14260891257,
+      "unrealizedPnl": 1868.841319364209,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-18T02:20:46.805776080Z",
-      "updatedAt": "2026-12-18T10:20:34.317975+08:00"
+      "priceUpdatedAt": "2026-12-18T08:29:45.340570237Z",
+      "updatedAt": "2026-12-18T16:29:31.675403+08:00"
     }
   ],
   "events": [
@@ -3557,9 +3557,9 @@
     "status": "READY",
     "source": "OFFICIAL",
     "limited": true,
-    "updatedAt": "2026-12-18T02:16:05.355Z",
+    "updatedAt": "2026-12-18T08:25:32.993Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-18T10:20:50.381679+08:00",
+  "fetchedAt": "2026-12-18T16:29:48.937674+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
