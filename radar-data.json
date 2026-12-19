@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-20T01:53:13.258706+08:00",
-  "equity": 703398.06990169,
-  "equityUpdatedAt": "2026-12-20T01:53:13.258706+08:00",
-  "marginBalance": 703398.06990169,
-  "marginBalanceUpdatedAt": "2026-12-20T01:53:13.258706+08:00",
+  "lastUpdatedAt": "2026-12-20T04:39:54.559153+08:00",
+  "equity": 677842.60682934,
+  "equityUpdatedAt": "2026-12-20T04:39:54.559153+08:00",
+  "marginBalance": 677842.60682934,
+  "marginBalanceUpdatedAt": "2026-12-20T04:39:54.559153+08:00",
   "equityStale": false,
-  "effectiveLeverage": 14.288185158352897,
+  "effectiveLeverage": 14.871077259922819,
   "valuationComplete": true,
-  "notional": 10050281.8627834,
-  "unrealizedPnl": -269277.04066031694,
+  "notional": 10080249.776226602,
+  "unrealizedPnl": -299194.1677701799,
   "positionCount": 2,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 6426.018,
       "quantityUnit": "币",
       "entryPrice": 1499.9496540431385,
-      "markPrice": 1543.04664865,
+      "markPrice": 1547.70622481,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 9915645.539064575,
-      "unrealizedPnl": -276942.06308959477,
+      "notional": 9945588.059341107,
+      "unrealizedPnl": -306884.5833661265,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-19T17:53:10.476927869Z",
-      "updatedAt": "2026-12-20T01:53:13.257403+08:00"
+      "priceUpdatedAt": "2026-12-19T20:40:01.986016298Z",
+      "updatedAt": "2026-12-20T04:39:54.556859+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -39,14 +39,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 140.76229897,
+      "markPrice": 140.78884753,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 134636.32371882617,
-      "unrealizedPnl": 7665.022429277812,
+      "notional": 134661.716885495,
+      "unrealizedPnl": 7690.415595946622,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-19T17:53:10.476927869Z",
-      "updatedAt": "2026-12-20T01:53:13.257501+08:00"
+      "priceUpdatedAt": "2026-12-19T20:40:01.986016298Z",
+      "updatedAt": "2026-12-20T04:39:54.5572+08:00"
     }
   ],
   "events": [
@@ -3557,9 +3557,9 @@
     "status": "READY",
     "source": "OFFICIAL",
     "limited": true,
-    "updatedAt": "2026-12-19T17:52:35.439Z",
+    "updatedAt": "2026-12-19T20:37:27.575Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-20T01:53:15.453801+08:00",
+  "fetchedAt": "2026-12-20T04:40:04.791990+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
