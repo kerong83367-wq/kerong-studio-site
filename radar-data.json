@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-28T01:52:17.486318+08:00",
-  "equity": 1432271.37187081,
-  "equityUpdatedAt": "2026-12-28T01:52:17.486317+08:00",
-  "marginBalance": 1432271.37187081,
-  "marginBalanceUpdatedAt": "2026-12-28T01:52:17.486317+08:00",
+  "lastUpdatedAt": "2026-12-28T05:36:18.720674+08:00",
+  "equity": 1518638.82692044,
+  "equityUpdatedAt": "2026-12-28T05:36:18.720673+08:00",
+  "marginBalance": 1518638.82692044,
+  "marginBalanceUpdatedAt": "2026-12-28T05:36:18.720673+08:00",
   "equityStale": false,
-  "effectiveLeverage": 10.461144609270528,
+  "effectiveLeverage": 9.794650050513793,
   "valuationComplete": true,
-  "notional": 14983197.940858828,
-  "unrealizedPnl": -65895.77332685723,
+  "notional": 14874535.862808494,
+  "unrealizedPnl": 44415.700805819346,
   "positionCount": 2,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 297.217,
       "quantityUnit": "币",
       "entryPrice": 49702.04620362853,
-      "markPrice": 49954.1,
+      "markPrice": 49585.72680435,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 14847207.739699999,
-      "unrealizedPnl": -74914.67319613828,
+      "notional": 14737720.963608494,
+      "unrealizedPnl": 34572.10289536712,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-27T17:52:22.325826122Z",
-      "updatedAt": "2026-12-28T01:52:17.484946+08:00"
+      "priceUpdatedAt": "2026-12-27T21:36:30.810308720Z",
+      "updatedAt": "2026-12-28T05:36:18.719288+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -39,14 +39,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 142.17777806,
+      "markPrice": 143.04,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 135990.2011588294,
-      "unrealizedPnl": 9018.899869281036,
+      "notional": 136814.8992000006,
+      "unrealizedPnl": 9843.597910452225,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-27T17:52:22.325826122Z",
-      "updatedAt": "2026-12-28T01:52:17.485027+08:00"
+      "priceUpdatedAt": "2026-12-27T21:36:30.810308720Z",
+      "updatedAt": "2026-12-28T05:36:18.719377+08:00"
     }
   ],
   "events": [
@@ -3392,34 +3392,14 @@
         "complete": true,
         "pnlKind": "OFFICIAL",
         "quality": "已实现盈亏"
-      },
-      {
-        "id": "official-5b2c58ed63a0be5b65f711c6",
-        "traderId": 2,
-        "traderName": "熬鹰资本",
-        "symbol": "ETHUSDT",
-        "side": "LONG",
-        "openedAt": "2026-08-26T21:10:46.768Z",
-        "closedAt": "2026-08-27T13:38:57.755Z",
-        "entryPrice": 2488.11178204,
-        "exitPrice": 2499.89531076,
-        "peakQuantity": 455.129,
-        "closedQuantity": 580.233,
-        "realizedPnl": 5928.85676287,
-        "quantityUnit": "币",
-        "pnlCurrency": "U",
-        "priceCurrency": "U",
-        "complete": true,
-        "pnlKind": "OFFICIAL",
-        "quality": "已实现盈亏"
       }
     ],
     "status": "READY",
     "source": "OFFICIAL",
     "limited": false,
-    "updatedAt": "2026-12-27T17:50:29.623Z",
+    "updatedAt": "2026-12-27T21:34:30.502Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-28T01:52:24.100705+08:00",
+  "fetchedAt": "2026-12-28T05:36:31.844992+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
