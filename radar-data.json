@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-28T09:39:45.107322+08:00",
-  "equity": 1732279.73351796,
-  "equityUpdatedAt": "2026-12-28T09:39:45.107322+08:00",
-  "marginBalance": 1732279.73351796,
-  "marginBalanceUpdatedAt": "2026-12-28T09:39:45.107322+08:00",
+  "lastUpdatedAt": "2026-12-28T16:51:08.461626+08:00",
+  "equity": 2000601.27348863,
+  "equityUpdatedAt": "2026-12-28T16:51:08.461626+08:00",
+  "marginBalance": 2000601.27348863,
+  "marginBalanceUpdatedAt": "2026-12-28T16:51:08.461626+08:00",
   "equityStale": false,
-  "effectiveLeverage": 8.474908288611681,
+  "effectiveLeverage": 7.233629358080441,
   "valuationComplete": true,
-  "notional": 14680911.871785393,
-  "unrealizedPnl": 231401.7206289213,
+  "notional": 14471608.105720473,
+  "unrealizedPnl": 438256.89789383917,
   "positionCount": 2,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 297.217,
       "quantityUnit": "币",
       "entryPrice": 49702.04620362853,
-      "markPrice": 48945.43703148,
+      "markPrice": 48245.34426537,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 14547415.958185392,
-      "unrealizedPnl": 224877.10831846908,
+      "notional": 14339336.486520473,
+      "unrealizedPnl": 432956.57998338697,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-28T01:40:00.547517577Z",
-      "updatedAt": "2026-12-28T09:39:45.1058+08:00"
+      "priceUpdatedAt": "2026-12-28T08:51:17.627476601Z",
+      "updatedAt": "2026-12-28T16:51:08.460029+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -39,14 +39,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 139.57,
+      "markPrice": 138.29,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 133495.91360000058,
-      "unrealizedPnl": 6524.612310452211,
+      "notional": 132271.61920000057,
+      "unrealizedPnl": 5300.317910452205,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-28T01:40:00.547517577Z",
-      "updatedAt": "2026-12-28T09:39:45.105891+08:00"
+      "priceUpdatedAt": "2026-12-28T08:51:17.627476601Z",
+      "updatedAt": "2026-12-28T16:51:08.460121+08:00"
     }
   ],
   "events": [
@@ -3372,34 +3372,14 @@
         "complete": true,
         "pnlKind": "OFFICIAL",
         "quality": "已实现盈亏"
-      },
-      {
-        "id": "official-c0ed68e5d56a8d29d81f12a5",
-        "traderId": 2,
-        "traderName": "熬鹰资本",
-        "symbol": "TRUMPUSDT",
-        "side": "LONG",
-        "openedAt": "2026-08-27T15:17:28.401Z",
-        "closedAt": "2026-08-29T06:07:31.868Z",
-        "entryPrice": 2.6208786,
-        "exitPrice": 2.82558617,
-        "peakQuantity": 110132.28,
-        "closedQuantity": 110132.28,
-        "realizedPnl": 22288.28905044,
-        "quantityUnit": "币",
-        "pnlCurrency": "U",
-        "priceCurrency": "U",
-        "complete": true,
-        "pnlKind": "OFFICIAL",
-        "quality": "已实现盈亏"
       }
     ],
     "status": "READY",
     "source": "OFFICIAL",
     "limited": false,
-    "updatedAt": "2026-12-28T01:38:14.207Z",
+    "updatedAt": "2026-12-28T08:46:41.372Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-28T09:40:00.839148+08:00",
+  "fetchedAt": "2026-12-28T16:51:21.785944+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
