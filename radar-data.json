@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2026-12-31T11:45:04.428923+08:00",
-  "equity": 935503.7993133,
-  "equityUpdatedAt": "2026-12-31T11:45:04.428923+08:00",
-  "marginBalance": 935503.7993133,
-  "marginBalanceUpdatedAt": "2026-12-31T11:45:04.428923+08:00",
+  "lastUpdatedAt": "2026-12-31T19:38:57.133876+08:00",
+  "equity": 968964.74750537,
+  "equityUpdatedAt": "2026-12-31T19:38:57.133876+08:00",
+  "marginBalance": 968964.74750537,
+  "marginBalanceUpdatedAt": "2026-12-31T19:38:57.133876+08:00",
   "equityStale": false,
-  "effectiveLeverage": 16.0656319457266,
+  "effectiveLeverage": 15.514619529764357,
   "valuationComplete": true,
-  "notional": 15029459.72359636,
-  "unrealizedPnl": -750052.3289269246,
+  "notional": 15033119.3953,
+  "unrealizedPnl": -755269.914623287,
   "positionCount": 3,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 184.40099999999998,
       "quantityUnit": "币",
       "entryPrice": 48385.84685147368,
-      "markPrice": 51058.7,
+      "markPrice": 51109.9,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 9415275.338699998,
-      "unrealizedPnl": -492876.7934414011,
+      "notional": 9424716.6699,
+      "unrealizedPnl": -502318.12464140187,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-31T03:45:13.805969047Z",
-      "updatedAt": "2026-12-31T11:45:04.427536+08:00"
+      "priceUpdatedAt": "2026-12-31T11:39:00.959137872Z",
+      "updatedAt": "2026-12-31T19:38:57.132411+08:00"
     },
     {
       "symbol": "ETHUSDT",
@@ -39,14 +39,14 @@
       "quantity": 3335.135,
       "quantityUnit": "币",
       "entryPrice": 1565.8143637087142,
-      "markPrice": 1644.1,
+      "markPrice": 1642.6,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 5483295.4535,
-      "unrealizedPnl": -261093.16559233735,
+      "notional": 5478292.751,
+      "unrealizedPnl": -256090.46309233733,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-31T03:45:13.805969047Z",
-      "updatedAt": "2026-12-31T11:45:04.427627+08:00"
+      "priceUpdatedAt": "2026-12-31T11:39:00.959137872Z",
+      "updatedAt": "2026-12-31T19:38:57.132514+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -54,14 +54,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 136.84439967,
+      "markPrice": 136.03,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 130888.93139636218,
-      "unrealizedPnl": 3917.6301068138077,
+      "notional": 130109.97440000057,
+      "unrealizedPnl": 3138.673110452204,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2026-12-31T03:45:13.805969047Z",
-      "updatedAt": "2026-12-31T11:45:04.427645+08:00"
+      "priceUpdatedAt": "2026-12-31T11:39:00.959137872Z",
+      "updatedAt": "2026-12-31T19:38:57.132532+08:00"
     }
   ],
   "events": [
@@ -3407,34 +3407,14 @@
         "complete": true,
         "pnlKind": "OFFICIAL",
         "quality": "已实现盈亏"
-      },
-      {
-        "id": "official-1d98fa75a428db277167123f",
-        "traderId": 2,
-        "traderName": "熬鹰资本",
-        "symbol": "XAUUSDT",
-        "side": "LONG",
-        "openedAt": "2026-09-01T19:26:14.907Z",
-        "closedAt": "2026-09-02T09:25:36.399Z",
-        "entryPrice": 4339.6179799,
-        "exitPrice": 4315.93239645,
-        "peakQuantity": 276.37,
-        "closedQuantity": 386.183,
-        "realizedPnl": -10403.79915258,
-        "quantityUnit": "币",
-        "pnlCurrency": "U",
-        "priceCurrency": "U",
-        "complete": true,
-        "pnlKind": "OFFICIAL",
-        "quality": "已实现盈亏"
       }
     ],
     "status": "READY",
     "source": "OFFICIAL",
     "limited": false,
-    "updatedAt": "2026-12-31T03:45:09.140Z",
+    "updatedAt": "2026-12-31T11:36:03.341Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2026-12-31T11:45:16.032749+08:00",
+  "fetchedAt": "2026-12-31T19:39:02.119763+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
