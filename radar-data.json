@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2027-01-01T08:13:16.002593+08:00",
-  "equity": 1399758.36150095,
-  "equityUpdatedAt": "2027-01-01T08:13:16.002593+08:00",
-  "marginBalance": 1399758.36150095,
-  "marginBalanceUpdatedAt": "2027-01-01T08:13:16.002593+08:00",
+  "lastUpdatedAt": "2027-01-01T14:56:29.186702+08:00",
+  "equity": 1387624.94058975,
+  "equityUpdatedAt": "2027-01-01T14:56:29.186701+08:00",
+  "marginBalance": 1387624.94058975,
+  "marginBalanceUpdatedAt": "2027-01-01T14:56:29.186701+08:00",
   "equityStale": false,
-  "effectiveLeverage": 10.42137188144841,
+  "effectiveLeverage": 10.500834459963752,
   "valuationComplete": true,
-  "notional": 14587402.429368299,
-  "unrealizedPnl": -311408.519891586,
+  "notional": 14571219.793650001,
+  "unrealizedPnl": -294039.8489732875,
   "positionCount": 3,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 184.40099999999998,
       "quantityUnit": "币",
       "entryPrice": 48385.84685147368,
-      "markPrice": 49407.774,
+      "markPrice": 49346.4,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 9110842.933373999,
-      "unrealizedPnl": -188444.3881154012,
+      "notional": 9099525.5064,
+      "unrealizedPnl": -177126.96114140193,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2027-01-01T00:13:23.630779144Z",
-      "updatedAt": "2027-01-01T08:13:16.000963+08:00"
+      "priceUpdatedAt": "2027-01-01T06:56:38.122712138Z",
+      "updatedAt": "2027-01-01T14:56:29.185306+08:00"
     },
     {
       "symbol": "ETHUSDT",
@@ -39,14 +39,14 @@
       "quantity": 3335.135,
       "quantityUnit": "币",
       "entryPrice": 1565.8143637087142,
-      "markPrice": 1603.34658333,
+      "markPrice": 1601.71,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 5347377.3071943,
-      "unrealizedPnl": -125175.01928663695,
+      "notional": 5341919.0808500005,
+      "unrealizedPnl": -119716.79294233775,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2027-01-01T00:13:23.630779144Z",
-      "updatedAt": "2027-01-01T08:13:16.001064+08:00"
+      "priceUpdatedAt": "2027-01-01T06:56:38.122712138Z",
+      "updatedAt": "2027-01-01T14:56:29.185408+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -54,14 +54,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 135.06,
+      "markPrice": 135.68,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 129182.18880000057,
-      "unrealizedPnl": 2210.887510452201,
+      "notional": 129775.20640000058,
+      "unrealizedPnl": 2803.9051104522077,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2027-01-01T00:13:23.630779144Z",
-      "updatedAt": "2027-01-01T08:13:16.001088+08:00"
+      "priceUpdatedAt": "2027-01-01T06:56:38.122712138Z",
+      "updatedAt": "2027-01-01T14:56:29.185428+08:00"
     }
   ],
   "events": [
@@ -3412,9 +3412,9 @@
     "status": "READY",
     "source": "OFFICIAL",
     "limited": false,
-    "updatedAt": "2027-01-01T00:12:39.974Z",
+    "updatedAt": "2027-01-01T06:53:39.619Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2027-01-01T08:13:25.598426+08:00",
+  "fetchedAt": "2027-01-01T14:56:38.993878+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
