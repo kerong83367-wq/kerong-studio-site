@@ -6,16 +6,16 @@
   "enabled": true,
   "baselineReady": true,
   "status": "LIVE",
-  "lastUpdatedAt": "2027-01-02T05:48:37.486349+08:00",
-  "equity": 1853043.58288034,
-  "equityUpdatedAt": "2027-01-02T05:48:37.486349+08:00",
-  "marginBalance": 1853043.58288034,
-  "marginBalanceUpdatedAt": "2027-01-02T05:48:37.486349+08:00",
+  "lastUpdatedAt": "2027-01-02T10:16:19.808251+08:00",
+  "equity": 1976325.77955276,
+  "equityUpdatedAt": "2027-01-02T10:16:19.808251+08:00",
+  "marginBalance": 1976325.77955276,
+  "marginBalanceUpdatedAt": "2027-01-02T10:16:19.808251+08:00",
   "equityStale": false,
-  "effectiveLeverage": 7.618510139573852,
+  "effectiveLeverage": 7.0830583025795075,
   "valuationComplete": true,
-  "notional": 14117431.32524613,
-  "unrealizedPnl": 157146.99383058448,
+  "notional": 13998430.721463095,
+  "unrealizedPnl": 274649.03023980703,
   "positionCount": 3,
   "positions": [
     {
@@ -24,14 +24,14 @@
       "quantity": 184.40099999999998,
       "quantityUnit": "币",
       "entryPrice": 48385.84685147368,
-      "markPrice": 47577.81293504,
+      "markPrice": 47222.9,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 8773396.28303431,
-      "unrealizedPnl": 149002.2622242877,
+      "notional": 8707949.9829,
+      "unrealizedPnl": 214448.56235859805,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2027-01-01T21:48:40.602776022Z",
-      "updatedAt": "2027-01-02T05:48:37.484878+08:00"
+      "priceUpdatedAt": "2027-01-02T02:16:21.718214290Z",
+      "updatedAt": "2027-01-02T10:16:19.806887+08:00"
     },
     {
       "symbol": "ETHUSDT",
@@ -39,14 +39,14 @@
       "quantity": 3335.135,
       "quantityUnit": "币",
       "entryPrice": 1565.8143637087142,
-      "markPrice": 1563.82294828,
+      "markPrice": 1547.99,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 5215560.648611818,
-      "unrealizedPnl": 6641.6392958446095,
+      "notional": 5162755.62865,
+      "unrealizedPnl": 59446.65925766235,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2027-01-01T21:48:40.602776022Z",
-      "updatedAt": "2027-01-02T05:48:37.48497+08:00"
+      "priceUpdatedAt": "2027-01-02T02:16:21.718214290Z",
+      "updatedAt": "2027-01-02T10:16:19.806972+08:00"
     },
     {
       "symbol": "NVDAUSDT",
@@ -54,14 +54,14 @@
       "quantity": 956.4800000000042,
       "quantityUnit": "币",
       "entryPrice": 132.74851673798491,
-      "markPrice": 134.32,
+      "markPrice": 133.53662378,
       "leverage": 0,
       "margin": 0.0,
-      "notional": 128474.39360000056,
-      "unrealizedPnl": 1503.0923104521892,
+      "notional": 127725.10991309497,
+      "unrealizedPnl": 753.8086235466053,
       "priceSource": "BINANCE 标记价",
-      "priceUpdatedAt": "2027-01-01T21:48:40.602776022Z",
-      "updatedAt": "2027-01-02T05:48:37.484987+08:00"
+      "priceUpdatedAt": "2027-01-02T02:16:21.718214290Z",
+      "updatedAt": "2027-01-02T10:16:19.80699+08:00"
     }
   ],
   "events": [
@@ -3367,34 +3367,14 @@
         "complete": true,
         "pnlKind": "OFFICIAL",
         "quality": "已实现盈亏"
-      },
-      {
-        "id": "official-cc71b4f0aedbb31a919c72ed",
-        "traderId": 2,
-        "traderName": "熬鹰资本",
-        "symbol": "SKHYNIXUSDT",
-        "side": "LONG",
-        "openedAt": "2026-09-02T18:34:07.499Z",
-        "closedAt": "2026-09-04T01:41:31.633Z",
-        "entryPrice": 1202.80794313,
-        "exitPrice": 1205.20633295,
-        "peakQuantity": 492.74,
-        "closedQuantity": 492.74,
-        "realizedPnl": 627.75442492,
-        "quantityUnit": "币",
-        "pnlCurrency": "U",
-        "priceCurrency": "U",
-        "complete": true,
-        "pnlKind": "OFFICIAL",
-        "quality": "已实现盈亏"
       }
     ],
     "status": "READY",
     "source": "OFFICIAL",
     "limited": false,
-    "updatedAt": "2027-01-01T21:45:52.867Z",
+    "updatedAt": "2027-01-02T02:11:31.787Z",
     "note": "历史仓位按平仓时间排序；盈亏与费用按各自口径展示，不重复加减。"
   },
-  "fetchedAt": "2027-01-02T05:48:43.605331+08:00",
+  "fetchedAt": "2027-01-02T10:16:23.770529+08:00",
   "source": "https://coin.911quant.com/api/public/traders/2"
 }
